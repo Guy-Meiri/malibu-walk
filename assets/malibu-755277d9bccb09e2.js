@@ -3981,7 +3981,7 @@ vec3 sunshower(vec3 sky,vec2 view){
  float d=length(view-centre)-radius;
  float band=d/mix(.034,.041,wide);
  float air=h(.004,.094,view.y)*(1.-h(.64,.985,min(sky.r,sky.g))*.48);
- float softness=bow.x*air*(.92+.12*clouds(view*1.7));
+ float softness=.82*bow.x*air*(.92+.12*clouds(view*1.7));
  // Violet on the inside, then lilac, pearl pink and cherry blossom.
  vec3 ink=mix(vec3(.691,.586,1.),vec3(.853,.702,1.),h(-.85,-.22,band));
  ink=mix(ink,vec3(1.,.822,.969),h(-.31,.13,band));
