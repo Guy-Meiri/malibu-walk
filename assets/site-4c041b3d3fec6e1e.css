@@ -1,0 +1,18 @@
+body { margin: 0; overflow: hidden; background: #aedffc }
+canvas { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: manipulation }
+body.hide canvas { cursor: none }
+#arrival {
+  position: fixed; inset: 0; z-index: 3; display: grid; justify-items: center;
+  align-items: end; background: #aedffc; padding: 0 16px calc(8vh + env(safe-area-inset-bottom));
+}
+#arrival img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
+#arrival div, noscript {
+  position: relative; z-index: 4; border: 1px solid white; border-radius: 24px;
+  padding: 12px 20px; font: 600 15px/1.4 system-ui,sans-serif; color: #264862;
+  text-align: center; background: #fffdfbf2; box-shadow: 0 3px 18px #24446a22;
+}
+#arrival button {
+  font: inherit; padding: 8px 16px; margin-left: 10px; border: 0; color: #803357;
+  background: #ffdae7; border-radius: 20px; cursor: pointer;
+}
+noscript { display: block }
